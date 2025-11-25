@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MkulimaConnect-CreateAccount</title>
+    <link rel="stylesheet" href="registrationandlogin.css">
+    <link href="https://fonts.cdnfonts.com/css/ngangguran" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <img src="IMAGES/farmer1.jpg" alt="picture of a farmer">
+        </div>
+        <div class="right">
+            <div class="form-box">
+                <h1 class="appname"><span class="logo">🌲</span>MkulimaConnect</h1>
+                <p class="brandline">Connecting Farmers, <br> Empowering Growth</p>
+                <div class="wrapper">
+                    <h2 class="registerlogin">Create Account</h2>
+                    <form class="registration">
+                        <div class="form-row names">
+                            <div class="fname">
+                                <label for="firstname">First Name:</label><br>
+                                <input type="text" id="firstname" placeholder="Your First Name" required><br>
+                            </div>
+                            <div class="lname">
+                                <label for="lastname">Last Name:</label><br>
+                                <input type="text" id="lastname" placeholder="Your Last Name" required><br>
+                            </div>
+                        </div>
+                        <div class="form-row emailandphone">
+                            <div class="em">
+                                <label for="email">Email:</label><br>
+                                <input type="email" id="email" placeholder="Your Email" required><br>
+                            </div>
+                            <div class="numbers">
+                                <label for="phonenumber">Phone Number:</label><br>
+                                <input type="number" id="phonenumber" placeholder="Phone Number" required><br>
+                            </div>
+                        </div>
+                        <div class="form-row location">
+                            <div class="county">
+                                <label for="county">Select Your County:</label><br>
+                                <select name="county" id="county" required>
+                                    <option value="">-- Select County --</option>
+                                    <option value="Mombasa">Mombasa</option>
+                                    <option value="Kwale">Kwale</option>
+                                    <option value="Kilifi">Kilifi</option>
+                                    <option value="Tana River">Tana River</option>
+                                    <option value="Lamu">Lamu</option>
+                                    <option value="Taita Taveta">Taita Taveta</option>
+                                    <option value="Garissa">Garissa</option>
+                                    <option value="Wajir">Wajir</option>
+                                    <option value="Mandera">Mandera</option>
+                                    <option value="Marsabit">Marsabit</option>
+                                    <option value="Isiolo">Isiolo</option>
+                                    <option value="Meru">Meru</option>
+                                    <option value="Tharaka Nithi">Tharaka Nithi</option>
+                                    <option value="Embu">Embu</option>
+                                    <option value="Kitui">Kitui</option>
+                                    <option value="Machakos">Machakos</option>
+                                    <option value="Makueni">Makueni</option>
+                                    <option value="Nyandarua">Nyandarua</option>
+                                    <option value="Nyeri">Nyeri</option>
+                                    <option value="Kirinyaga">Kirinyaga</option>
+                                    <option value="Murang'a">Murang'a</option>
+                                    <option value="Kiambu">Kiambu</option>
+                                    <option value="Turkana">Turkana</option>
+                                    <option value="West Pokot">West Pokot</option>
+                                    <option value="Samburu">Samburu</option>
+                                    <option value="Trans Nzoia">Trans Nzoia</option>
+                                    <option value="Uasin Gishu">Uasin Gishu</option>
+                                    <option value="Elgeyo Marakwet">Elgeyo Marakwet</option>
+                                    <option value="Nandi">Nandi</option>
+                                    <option value="Baringo">Baringo</option>
+                                    <option value="Laikipia">Laikipia</option>
+                                    <option value="Nakuru">Nakuru</option>
+                                    <option value="Narok">Narok</option>
+                                    <option value="Kajiado">Kajiado</option>
+                                    <option value="Kericho">Kericho</option>
+                                    <option value="Bomet">Bomet</option>
+                                    <option value="Kakamega">Kakamega</option>
+                                    <option value="Vihiga">Vihiga</option>
+                                    <option value="Bungoma">Bungoma</option>
+                                    <option value="Busia">Busia</option>
+                                    <option value="Siaya">Siaya</option>
+                                    <option value="Kisumu">Kisumu</option>
+                                    <option value="Homa Bay">Homa Bay</option>
+                                    <option value="Migori">Migori</option>
+                                    <option value="Kisii">Kisii</option>
+                                    <option value="Nyamira">Nyamira</option>
+                                    <option value="Nairobi">Nairobi</option>
+                                </select>
+                            </div>
+                            <div class="farmaddress">
+                                <label for="address">Your Address:</label><br>
+                                <input type="text" id="address" placeholder="Your Farm Address" required><br>
+                            </div>
+                        </div>
+                        <div class="form-row passwords">
+                            <div class="newpass">
+                                <label for="passone">New Password:</label><br>
+                                <input type="password" id="passone" placeholder="New Password" required><br>
+                            </div>
+                            <div class="oldpass">
+                                <label for="passtwo">Confirm Password:</label><br>
+                                <input type="password" id="passtwo" placeholder="Confirm Your Password" required><br>
+                            </div>
+                        </div>
+                        <div class="check">
+                            <input type="checkbox" id="checks" required>
+                            <div class="checks"><label for="checks">I accept the terms and conditions of
+                                    MkulimaConnect</label></div>
+
+                        </div>
+                        <button type="submit">Register</button>
+                        <p class="login-info">Already have an account?<a href="login.html">Log In</a></p>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="firebase-auth.js"></script>
+    <script type="module" src="registration.js"></script>
+
+
+</body>
+
+</html>

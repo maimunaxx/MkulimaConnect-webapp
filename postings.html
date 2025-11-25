@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Equipment</title>
+  <link rel="stylesheet" href="postings.css" />
+  <link href="https://fonts.cdnfonts.com/css/ngangguran" rel="stylesheet">
+
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <div class="title">MkulimaConnect</div>
+      <div class="brandline">Connecting Farmers, <br> Empowering Growth</div>
+    </div>
+    <div class="links">
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="equipment.html"> Equipment </a></li>
+        <li class="active"><a href="postings.html"> Post Equipment</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="contact.html">Help</a> </li>
+        <li><a href="profile.html">Profile</a> </li>
+      </ul>
+    </div>
+  </div>
+
+  <header>
+    <h1>Post Your Equipment</h1>
+  </header>
+
+  <main class="form-container">
+    <form id="equipment-form">
+      <label for="name">Equipment Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="description">Description:</label>
+      <textarea id="description" name="description" rows="4" required></textarea>
+
+      <label for="location">Select Your County:</label><br>
+      <select name="location" id="location" required>
+        <option value="">-- Select County --</option>
+        <option value="Mombasa">Mombasa</option>
+        <option value="Kwale">Kwale</option>
+        <option value="Kilifi">Kilifi</option>
+        <option value="Tana River">Tana River</option>
+        <option value="Lamu">Lamu</option>
+        <option value="Taita Taveta">Taita Taveta</option>
+        <option value="Garissa">Garissa</option>
+        <option value="Wajir">Wajir</option>
+        <option value="Mandera">Mandera</option>
+        <option value="Marsabit">Marsabit</option>
+        <option value="Isiolo">Isiolo</option>
+        <option value="Meru">Meru</option>
+        <option value="Tharaka Nithi">Tharaka Nithi</option>
+        <option value="Embu">Embu</option>
+        <option value="Kitui">Kitui</option>
+        <option value="Machakos">Machakos</option>
+        <option value="Makueni">Makueni</option>
+        <option value="Nyandarua">Nyandarua</option>
+        <option value="Nyeri">Nyeri</option>
+        <option value="Kirinyaga">Kirinyaga</option>
+        <option value="Murang'a">Murang'a</option>
+        <option value="Kiambu">Kiambu</option>
+        <option value="Turkana">Turkana</option>
+        <option value="West Pokot">West Pokot</option>
+        <option value="Samburu">Samburu</option>
+        <option value="Trans Nzoia">Trans Nzoia</option>
+        <option value="Uasin Gishu">Uasin Gishu</option>
+        <option value="Elgeyo Marakwet">Elgeyo Marakwet</option>
+        <option value="Nandi">Nandi</option>
+        <option value="Baringo">Baringo</option>
+        <option value="Laikipia">Laikipia</option>
+        <option value="Nakuru">Nakuru</option>
+        <option value="Narok">Narok</option>
+        <option value="Kajiado">Kajiado</option>
+        <option value="Kericho">Kericho</option>
+        <option value="Bomet">Bomet</option>
+        <option value="Kakamega">Kakamega</option>
+        <option value="Vihiga">Vihiga</option>
+        <option value="Bungoma">Bungoma</option>
+        <option value="Busia">Busia</option>
+        <option value="Siaya">Siaya</option>
+        <option value="Kisumu">Kisumu</option>
+        <option value="Homa Bay">Homa Bay</option>
+        <option value="Migori">Migori</option>
+        <option value="Kisii">Kisii</option>
+        <option value="Nyamira">Nyamira</option>
+        <option value="Nairobi">Nairobi</option>
+      </select>
+      <button type="button" id="get-location">📍 Use My Exact Location</button>
+      <p id="location-status"></p>
+
+      <label for="price">Price per day (Ksh):</label>
+      <input type="number" id="price" name="price" required />
+
+      <label for="contact">Contact Info:</label>
+      <input type="text" id="contact" name="contact" required />
+
+      <button type="submit">Post Equipment</button>
+    </form>
+  </main>
+  <script type="module" src="postings.js"></script>
+  <script type="module" src="firebase-full.js"></script>
+
+</body>
+
+</html>

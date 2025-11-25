@@ -1,0 +1,201 @@
+ body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+}
+
+ .navbar {
+     display: flex;
+     justify-content: space-between;
+     height: 20%;
+     padding: 12px;
+ }
+
+ .title {
+     font-family: 'Ngangguran', sans-serif;
+     color: #336939;
+     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+     font-size: 1.2rem;
+     margin-bottom: 0;
+ }
+
+ .brandline {
+
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-size: 0.7rem;
+     color: #336939;
+     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+     line-height: 1.2;
+     margin-top: -4px;
+ }
+
+ ul {
+     display: flex;
+     justify-content: space-between;
+     gap: 25px;
+ }
+
+ li {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-size: 0.9rem;
+     color: #336939;
+     list-style-type: none;
+     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+ }
+ li a {
+    text-decoration: none;
+    color: #336939;
+    transition: color 0.3s;
+}
+
+li a:hover {
+    color: #3ea84a;
+}
+
+li.active a {
+    font-weight: bold;
+    color:#336939;
+    border-bottom: 2px solid #336939;
+}
+
+header {
+  background-color: #336939;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  height:3.5rem;
+}
+
+
+.form-container {
+  max-width: 600px;
+  background: white;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+  color: #336939;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="file"],
+textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  background-color: #336939;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
+
+button:hover {
+  background-color: #3ea84a;
+}
+#location-status{
+  font-size: 0.9em;
+  color:#336939;
+}
+select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: white;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+select:focus {
+  outline: none;
+  border-color: #336939;
+  box-shadow: 0 0 5px rgba(51, 105, 57, 0.5);
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 1rem;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 0;
+  }
+
+  li {
+    font-size: 1rem;
+  }
+
+  header {
+    height: auto;
+    padding: 1rem 0.5rem;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .brandline {
+    font-size: 0.65rem;
+  }
+
+  .form-container {
+    width: 90%;
+    padding: 1.5rem;
+    margin: 1rem auto;
+  }
+
+  input[type="text"],
+  input[type="number"],
+  input[type="file"],
+  textarea {
+    font-size: 1rem;
+    padding: 0.8rem;
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 1rem;
+  }
+    select {
+    font-size: 1rem;
+    padding: 0.8rem;
+    width: 100%;
+  }
+
+}
+
+
+
